@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+
+  #app {
+    min-height: 100%;
+  }
+}
+
+@layer components {
+  .hms-card {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+
+  .hms-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none ring-0 transition focus:border-sky-300 focus:ring-4 focus:ring-sky-100;
+  }
+
+  .hms-label {
+    @apply text-sm font-medium text-slate-700;
+  }
+
+  .hms-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition;
+  }
+
+  .hms-btn-primary {
+    @apply hms-btn bg-sky-600 text-white hover:bg-sky-700 focus:outline-none focus:ring-4 focus:ring-sky-200;
+  }
+
+  .hms-btn-ghost {
+    @apply hms-btn border border-slate-200 bg-white text-slate-800 hover:bg-slate-50;
+  }
+
+  .hms-btn-danger {
+    @apply hms-btn bg-rose-600 text-white hover:bg-rose-700 focus:outline-none focus:ring-4 focus:ring-rose-200;
+  }
+}
